@@ -1,60 +1,31 @@
-# goit-js-hw-template
+# JavaScript 10 - Asynchronous coffee orders
 
-Стартовий шаблон для домашніх робіт №9–12 блоку **JavaScript**. Зібраний на
-[Vite](https://vite.dev/): локальний дев-сервер, збірка в продакшн і
-автоматичний деплой живої сторінки на GitHub Pages.
+Individual learning exercises from the GoIT JavaScript course. A coffee-order simulator using promises, delayed fulfilment or rejection, and a timestamped order log.
 
-## 1. Створи репозиторій зі шаблону
+[Hosted page](https://ruslon69.github.io/goit-js-hw-10/) · [Source code](https://github.com/Ruslon69/goit-js-hw-10)
 
-Натисни зелену кнопку **Use this template** і обери опцію
-**Create a new repository**.
+## What this repository covers
 
-![Створення репозиторію за шаблоном, крок 1](./assets/template-step-1.jpg)
+A coffee-order simulator using promises, delayed fulfilment or rejection, and a timestamped order log.
 
-Відкриється сторінка нового репозиторію. Назви його за номером завдання
-(`goit-js-hw-09`, `goit-js-hw-10` і так далі до `goit-js-hw-12`), переконайся, що
-репозиторій **публічний** (Public), і натисни **Create repository from
-template**.
+## Technologies
 
-![Створення репозиторію за шаблоном, крок 2](./assets/template-step-2.png)
+JavaScript, HTML and CSS, Vite.
 
-## 2. Увімкни живу сторінку (GitHub Pages)
+## Structure
 
-Одразу після створення репозиторію:
+- `src/` - page markup, styles and JavaScript modules.
+- `vite.config.js` - development and production build settings.
 
-1. Відкрий **Settings → Pages**.
-2. У розділі **Source** обери **GitHub Actions**.
-
-![Налаштування GitHub Pages: Settings → Pages → Source → GitHub Actions](./assets/pages-github-actions.jpg)
-
-Тепер щоразу, коли ти пушиш у гілку `main`, GitHub автоматично збирає проєкт і
-оновлює живу сторінку. Посилання на неї зʼявиться там само, у **Settings →
-Pages** (перший деплой — за хвилину-дві після першого пушу з твоїм кодом).
-
-Адреса матиме вигляд `https://<твій-нік>.github.io/<назва-репозиторію>/` — шлях у
-ній завжди дорівнює назві твого репозиторію (збірка підставляє її автоматично).
-
-## 3. Запусти проєкт локально
-
-Склонуй свій новий репозиторій на компʼютер, відкрий у VS Code і в терміналі:
+## Run locally
 
 ```bash
-npm install     # один раз після клону — ставить залежності
-npm run dev     # запускає дев-сервер, адреса зʼявиться в терміналі
+npm ci
+npm run dev
 ```
 
-Відкрий адресу з терміналу (зазвичай `http://localhost:5173`) у браузері.
-Сторінка сама оновлюється, коли ти зберігаєш файли.
+Create the production build with `npm run build`.
 
-## 4. Пиши код
+## Learning context
 
-- Розмітку — у `src/index.html`.
-- JavaScript — у `src/main.js`. Додаткові модулі створюй поруч у `src/` і
-  імпортуй їх у `main.js`.
-- Стилі — у `src/css/styles.css`.
-
-Якщо за завданням потрібно кілька сторінок — додай ще `.html`-файли в `src/`
-(наприклад `src/gallery.html`), збірка підхопить їх автоматично.
-
-Якщо завдання вимагає сторонніх бібліотек — встанови їх через `npm` за
-інструкцією в описі домашнього завдання.
+Educational coursework based on GoIT assignments. The repository name is retained so existing homework links remain usable.
